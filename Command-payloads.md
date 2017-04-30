@@ -43,12 +43,12 @@
     "version": "1.0",
     "notifyUrl": [ "http://www.test.de", "http://www.test.de" ],
     "notifyData": [
-      {
-        "uuid": "${newuuid}"
-      }
+    {
+      "uuid": "${newuuid}"
+    }
     ],
     "serverless": "true"
-  }
+}
 ```
 #Images
 ## Images.RelinkAll
