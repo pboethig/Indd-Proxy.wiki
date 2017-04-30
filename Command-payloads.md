@@ -19,7 +19,7 @@
     "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
     "version": "1.0"
 }
-
+```
 ## Document.ExportPDF
 - Exports document as pdf
 ###Payload
@@ -30,7 +30,6 @@
     "version": "1.0",
     "exportFolderPath": "Z:/indd/exports"
 }
-```
 ```
 ## Document.CreateCopy
 - Creates a copy of a given document. No InddServer is needed.
