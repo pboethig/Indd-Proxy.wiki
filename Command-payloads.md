@@ -20,5 +20,22 @@
     "version": "1.0"
 }
 ```
-
+## Document.CreateCopy
+- Creates a copy of a given document. No InddServer is needed.
+- Accepts a notify URL. (not implemented yet) to inform the client
+###Payload
+```json
+{
+    "classname": "Document.CreateCopy",
+    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+    "version": "1.0",
+    "notifyUrl": [ "http://www.test.de", "http://www.test.de" ],
+    "notifyData": [
+      {
+        "uuid": "${newuuid}"
+      }
+    ],
+    "serverless": "true"
+  }
+```
 
