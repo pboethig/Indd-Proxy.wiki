@@ -1,1 +1,5 @@
-Welcome to the Indd-Proxy wiki!
+Welcome to Indd-Proxy
+
+Feel free to contrubute and evolve this Project.
+
+Peter
