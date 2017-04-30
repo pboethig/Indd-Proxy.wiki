@@ -22,7 +22,8 @@
 ```
 ## Document.CreateCopy
 - Creates a copy of a given document. No InddServer is needed.
-- Accepts a notify URL. (not implemented yet) to inform the client
+- Accepts a notify URL. (not implemented yet) to inform the Client
+- Accepts a Client side notify data object with placeholders, which will be replaced
 ###Payload
 ```json
 {
