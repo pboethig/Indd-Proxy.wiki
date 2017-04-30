@@ -2,8 +2,6 @@
 ## Document.Open
 - opens a Indesign Document for working. If the document is open, the opened instance will be used.
 - starts IndesignServer if no instance is available
-
-###Payload
 ```json
 {
     "classname": "Document.Open",
@@ -13,8 +11,6 @@
 ```
 ## Document.SaveAndClose
 - Saves and Closes the requested document
-
-###Payload
 ```json
 {
     "classname": "Document.SaveAndClose",
@@ -24,8 +20,6 @@
 ```
 ## Document.ExportPDF
 - Exports document as pdf
-
-###Payload
 ```json
 {
     "classname": "Document.ExportPDF",
@@ -38,8 +32,6 @@
 - Creates a copy of a given document. No InddServer is needed.
 - Accepts a notify URL. (not implemented yet) to inform the Client
 - Accepts a Client side notify data object with placeholders, which will be replaced
-
-###Payload
 ```json
 {
     "classname": "Document.CreateCopy",
@@ -57,8 +49,6 @@
 #Images
 ## Images.RelinkAll
 - Sets a new basepath on all Images of a document. (Impottand on migrations)
-
-###Payload
 ```json
 {
     "classname": "Images.RelinkAll",
@@ -69,8 +59,6 @@
 ```
 ## Images.SetLink
 - Sets new links on a list of graphic objects
-
-###Payload
 ```json
 {
     "classname": "Images.SetLinks",
