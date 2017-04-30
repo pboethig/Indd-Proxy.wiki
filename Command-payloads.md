@@ -84,5 +84,5 @@
         "basePath": "Z:/indd/assets"
       }
     ]
-  }
+}
 ```
