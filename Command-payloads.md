@@ -38,5 +38,17 @@
     ],
     "serverless": "true"
   }
-```
 
+#Images
+```
+## Images.RelinkAll
+- Sets a new basepath on all Images of a document. (Impottand on migrations)
+###Payload
+```json
+{
+    "classname": "Images.RelinkAll",
+    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+    "version": "1.0",
+    "basePath": "Z:/indd/templates/c2335ce8-7000-4287-8972-f355ed23bd7f"
+}
+```
