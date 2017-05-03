@@ -99,5 +99,25 @@
       ]
 }
 ```
-
+## Book.Open
+- Opens a book
+```json
+{
+      "classname": "Book.Open",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indb",
+      "version": "1.0"
+}
+```
+## Book.ExportPDF
+- Exports a book as PDF
+```json
+{
+      "classname": "Book.ExportPDF",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indb",
+      "version": "1.0",
+      "exportFolderPath": "Z:/indd/exports"
+}
+```
 
