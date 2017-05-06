@@ -120,4 +120,26 @@
       "exportFolderPath": "Z:/indd/exports"
 }
 ```
-
+```
+## Book.Contents.Add
+- adds a list with documents to a book
+```json
+ {
+      "classname": "Book.Contents.Add",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indb",
+      "version": "5.0 - Kopie",
+      "Uuids": [
+        {
+          "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+          "extension": "indd",
+          "version": "2.0"
+        },
+        {
+          "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+          "extension": "indd",
+          "version": "3.0"
+        }
+      ]
+    }
+```
