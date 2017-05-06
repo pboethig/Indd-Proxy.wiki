@@ -1,3 +1,13 @@
+#Some General properties:
+
+### ticketId = the id of the current json payload
+### version = the the Version of the processed indd , indb document
+### documentFolderPath = the path to the documentfolder. In most cases it is some like "Z:\\alongpath" 
+### Extension = the Extension of the document (indd, indb, idml, jpg)
+### uuid = the filename of the document. In this case we are using real Guuid 
+
+
+##Available Commands
 #Document
 ## Document.Open
 - opens a Indesign Document for working. If the document is open, the opened instance will be used.
@@ -6,7 +16,8 @@
 {
     "classname": "Document.Open",
     "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0"
+    "version": "1.0",
+    "extension": "indd"
 }
 ```
 ## Document.SaveAndClose
@@ -15,7 +26,8 @@
 {
     "classname": "Document.SaveAndClose",
     "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0"
+    "version": "1.0",
+    "extension": "indd"
 }
 ```
 ## Document.ExportPDF
@@ -25,6 +37,7 @@
     "classname": "Document.ExportPDF",
     "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
     "version": "1.0",
+    "extension": "indd",
     "exportFolderPath": "Z:/indd/exports"
 }
 ```
@@ -37,6 +50,7 @@
     "classname": "Document.CreateCopy",
     "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
     "version": "1.0",
+    "extension": "indd",
     "notifyUrl": [ "http://www.test.de", "http://www.test.de" ],
     "notifyData": [
     {
@@ -54,6 +68,7 @@
     "classname": "Images.RelinkAll",
     "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
     "version": "1.0",
+    "extension": "indd",
     "basePath": "Z:/indd/templates/c2335ce8-7000-4287-8972-f355ed23bd7f"
 }
 ```
@@ -64,6 +79,7 @@
     "classname": "Images.SetLinks",
     "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
     "version": "1.0",
+    "extension": "indd",
     "objectToImageLinkMap": [
       {
         "objectId": "3222",
@@ -87,6 +103,7 @@
       "classname": "TextFrames.SetContents",
       "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
       "version": "1.0",
+      "extension": "indb",
       "frameIdToContentsMap": [
         {
           "frameId": "7256",
