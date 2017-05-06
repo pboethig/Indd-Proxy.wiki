@@ -42,7 +42,8 @@
 }
 ```
 ## Document.ExportHTMLFX
-- Exports document as HTML with css, javascript  
+- Exports document as HTML with css, JavaScript. This is productionready. For instance to publish on contentportals.
+- Not to use for email Newsletters, because of JavaScript.   
 ```json
 {
       "classname": "Document.ExportHTMLFX",
@@ -50,7 +51,7 @@
       "extension": "indd",
       "version": "6.0",
       "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\exports"
-    }
+}
 ```
 ## Document.CreateCopy
 - Creates a copy of a given document. No InddServer is needed.
