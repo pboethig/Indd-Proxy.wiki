@@ -95,9 +95,8 @@
       }
     ]
 }
-
-# TextFrames
 ```
+# TextFrames
 ## TextFrames.SetContents
 - Sets new text Content to a textframe
 ```json
