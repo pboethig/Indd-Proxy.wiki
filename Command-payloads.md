@@ -1,4 +1,4 @@
-##Some General properties:
+## Some General properties:
 
 - ticketId = the id of the current json payload
 - version = the the Version of the processed indd , indb document
@@ -7,8 +7,8 @@
 - uuid = the filename of the document. In this case we are using real Guuid 
 
 
-##Available Commands
-#Document
+# Available Commands
+# Document
 ## Document.Open
 - opens a Indesign Document for working. If the document is open, the opened instance will be used.
 - starts IndesignServer if no instance is available
@@ -60,7 +60,7 @@
     "serverless": "true"
 }
 ```
-#Images
+# Images
 ## Images.RelinkAll
 - Sets a new basepath on all Images of a document. (Impottand on migrations)
 ```json
@@ -95,6 +95,8 @@
       }
     ]
 }
+
+# TextFrames
 ```
 ## TextFrames.SetContents
 - Sets new text Content to a textframe
@@ -115,6 +117,8 @@
         }
       ]
 }
+
+# Books
 ```
 ## Book.Open
 - Opens a book
