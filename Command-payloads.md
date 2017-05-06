@@ -1,10 +1,10 @@
-#Some General properties:
+###Some General properties:
 
-### ticketId = the id of the current json payload
-### version = the the Version of the processed indd , indb document
-### documentFolderPath = the path to the documentfolder. In most cases it is some like "Z:\\alongpath" 
-### Extension = the Extension of the document (indd, indb, idml, jpg)
-### uuid = the filename of the document. In this case we are using real Guuid 
+ticketId = the id of the current json payload
+version = the the Version of the processed indd , indb document
+documentFolderPath = the path to the documentfolder. In most cases it is some like "Z:\\alongpath" 
+Extension = the Extension of the document (indd, indb, idml, jpg)
+uuid = the filename of the document. In this case we are using real Guuid 
 
 
 ##Available Commands
