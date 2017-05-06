@@ -120,7 +120,6 @@
       "exportFolderPath": "Z:/indd/exports"
 }
 ```
-```
 ## Book.Contents.Add
 - adds a list with documents to a book
 ```json
