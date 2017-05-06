@@ -41,6 +41,17 @@
     "exportFolderPath": "Z:/indd/exports"
 }
 ```
+## Document.ExportHTMLFX
+- Exports document as HTML with css, javascript  
+```json
+{
+      "classname": "Document.ExportHTMLFX",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "6.0",
+      "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\exports"
+    }
+```
 ## Document.CreateCopy
 - Creates a copy of a given document. No InddServer is needed.
 - Accepts a notify URL. (not implemented yet) to inform the Client
