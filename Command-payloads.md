@@ -117,9 +117,8 @@
         }
       ]
 }
-
-# Books
 ```
+# Books
 ## Book.Open
 - Opens a book
 ```json
