@@ -8,7 +8,7 @@ Here is a sample from a document with 3 pages, 4 Layers 3 Images and a TextFrame
 ```json
 {
   "Type": "Document",
-  "Id": 59,
+  "Id": 1,
   "Name": "7.0.indd",
   "FullName": "C:\\Users\\win10\\Documents\\Visual Studio 2017\\Projects\\Indd-Proxy\\Tests\\Functional\\Fixures\\templates\\c2335ce8-7000-4287-8972-f355ed23bd7f\\7.0.indd",
   "Label": "",
@@ -21,7 +21,7 @@ Here is a sample from a document with 3 pages, 4 Layers 3 Images and a TextFrame
   "TypographicMeasurementUnits": "idPoints",
   "Layers": [
     {
-      "Type": "Note",
+      "Type": "Layer",
       "Id": 325,
       "Name": "Ebene 4",
       "Label": "",
@@ -29,7 +29,7 @@ Here is a sample from a document with 3 pages, 4 Layers 3 Images and a TextFrame
       "Visible": true
     },
     {
-      "Type": "Note",
+      "Type": "Layer",
       "Id": 318,
       "Name": "Ebene 3",
       "Label": "",
@@ -37,7 +37,7 @@ Here is a sample from a document with 3 pages, 4 Layers 3 Images and a TextFrame
       "Visible": true
     },
     {
-      "Type": "Note",
+      "Type": "Layer",
       "Id": 311,
       "Name": "Ebene 2",
       "Label": "",
@@ -45,7 +45,7 @@ Here is a sample from a document with 3 pages, 4 Layers 3 Images and a TextFrame
       "Visible": true
     },
     {
-      "Type": "Note",
+      "Type": "Layer",
       "Id": 196,
       "Name": "Ebene 1",
       "Label": "",
