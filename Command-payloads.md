@@ -6,7 +6,9 @@
 - extension = the Extension of the document (indd, indb, idml, jpg)
 - uuid = the filename of the document. In this case we are using real Guuid 
 
-## Sampleticket with one command to Export an InDesignDocument as JSON
+## Sampleticket 
+- Ticket with one command to Export an InDesignDocument as JSON
+
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
