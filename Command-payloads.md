@@ -6,6 +6,28 @@
 - extension = the Extension of the document (indd, indb, idml, jpg)
 - uuid = the filename of the document. In this case we are using real Guuid 
 
+## Sampleticket with one command to Export an InDesignDocument as JSON
+```json
+{
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
+      "classname": "Document.ExportJSON",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "7.0",
+      "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\templates"
+    }
+  ]
+}
+```
 
 # Available Commands
 # Document
