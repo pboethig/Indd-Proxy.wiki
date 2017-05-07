@@ -53,6 +53,17 @@
       "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\exports"
 }
 ```
+## Document.ExportJSON
+- Exports document JSON. This is for generating web frontends / Editor clients for a document. 
+```json
+{
+      "classname": "Document.ExportJSON",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "7.0",
+      "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\templates"
+}
+```
 ## Document.CreateCopy
 - Creates a copy of a given document. No InddServer is needed.
 - Accepts a notify URL. (not implemented yet) to inform the Client
