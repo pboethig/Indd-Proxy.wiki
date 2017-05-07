@@ -8,6 +8,7 @@
 
 ## Sampleticket 
 - Ticket with one command to Export an InDesignDocument as JSON
+- Read the following wiki to get more info on the JSON Export command Response: https://github.com/pboethig/Indd-Proxy/wiki/Understanding-JSON-Export
 
 ```json
 {
