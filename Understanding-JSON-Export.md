@@ -2,6 +2,8 @@ The JSON Export of a complete multipaged, Multilayered and multispreaded documen
 
 So the JSON Export can get fast more than 400 Lines. If ypu are not familar with Indesign, dont be sared. The structure is well formatted and easaly understandable after a while. To help you out each object has ist own Type e.g. "Type:"TextFrame""
 
+In near future there will be a more advanced description of each available Parameter
+
 Here is a sample from a document with 3 pages, 4 Layers 3 Images and a TextFrame with 3 anchored Images:
 ```json
 {
