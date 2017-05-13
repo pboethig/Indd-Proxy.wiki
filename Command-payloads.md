@@ -321,7 +321,8 @@
       "version": "1.0"
     }
   ]
-}```
+}
+```
 ## Book.ExportPDF
 - Exports a book as PDF
 ```json
@@ -349,7 +350,8 @@
       "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\exports"
     }
   ]
-}```
+}
+```
 ## Book.Contents.Add
 - adds a list with documents to a book
 ```json
