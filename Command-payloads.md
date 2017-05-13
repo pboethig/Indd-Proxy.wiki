@@ -10,6 +10,11 @@
 - Ticket with one command to Export an InDesignDocument as JSON
 - Read the following wiki to get more info on the JSON Export command Response: https://github.com/pboethig/Indd-Proxy/wiki/Understanding-JSON-Export
 
+## Responseobject 
+- Each Ticket will be notified via webhook, if a property "urls" is defined in the ticket.response object.
+- You can request each pupblic property of the ticketobject by simply add the path to the property in Response.additionalData
+ 
+
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
@@ -31,7 +36,6 @@
   ]
 }
 ```
-
 # Available Commands
 # Document
 ## Document.Open
@@ -80,7 +84,8 @@
 }
 ```
 ## Document.ExportPDF
-- Exports document as pdf
+- Exports document as PDF
+- in Response.AdditionalData you find paths and Infos to the exported files
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
@@ -111,6 +116,7 @@
 ## Document.ExportHTMLFX
 - Exports document as HTML with css, JavaScript. This is productionready. For instance to publish on contentportals.
 - Not to use for email Newsletters, because of JavaScript.   
+- in Response.AdditionalData you find paths and Infos to the exported files
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
@@ -144,6 +150,7 @@
 ```
 ## Document.ExportJSON
 - Exports document JSON. This is for generating web frontends / Editor clients for a document. 
+- in Response.AdditionalData you find paths and Infos to the exported files
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
@@ -175,6 +182,7 @@
 - Creates a copy of a given document. No InddServer is needed.
 - Accepts a notify URL. (not implemented yet) to inform the Client
 - Accepts a Client side notify data object with placeholders, which will be replaced
+- in Response.AdditionalData you find paths and Infos to the exported files
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
