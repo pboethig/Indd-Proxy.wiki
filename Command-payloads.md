@@ -1,4 +1,4 @@
-## Some General properties:
+## Some general properties:
 
 - ticketId = the id of the current json payload
 - version = the the Version of the processed indd , indb document
@@ -7,8 +7,8 @@
 - uuid = the filename of the document. In this case we are using real Guuid 
 
 ## Sampleticket 
-- Ticket with one command to Export an InDesignDocument as JSON
-- Read the following wiki to get more info on the JSON Export command Response: https://github.com/pboethig/Indd-Proxy/wiki/Understanding-JSON-Export
+- Ticket with one command to export an InDesignDocument as JSON
+- Read the following wiki to get more info on the JSON Export command response: https://github.com/pboethig/Indd-Proxy/wiki/Understanding-JSON-Export
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
@@ -32,10 +32,9 @@
 
 ```
 ## Responseobject 
-- Each Ticket will be notified via webhook, if a property "urls" is defined in the ticket.response object.
-- You can request each public property of the ticketobject by simply add the path to the property in Response.additionalData
-For instance if you want to get the Property exportFilePath from Document.ExportPdf commannd, you can add following json object in the Response object in the jsonticket
-
+- Each Ticket will be notified via webhook, if a property "urls" is defined in the ticket.Response object.
+- You can request each public property of the ticketobject by simply add the path to the property in Response.AdditionalData
+For instance, if you want to get the property "exportFilePath" from Document.ExportPdf commannd in the webhookresponse, you can add following json object in the Response object in the jsonticket. This will send you the property as key valuepair per http request to the defined URLs under Ticket.Response.urls
 
 ```json
    "additionalData": [
