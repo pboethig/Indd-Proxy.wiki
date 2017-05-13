@@ -39,31 +39,73 @@
 - starts IndesignServer if no instance is available
 ```json
 {
-    "classname": "Document.Open",
-    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0",
-    "extension": "indd"
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
+      "classname": "Document.Open",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "1.0"
+    }
+  ]
 }
 ```
 ## Document.SaveAndClose
 - Saves and Closes the requested document
 ```json
 {
-    "classname": "Document.SaveAndClose",
-    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0",
-    "extension": "indd"
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
+      "classname": "Document.SaveAndClose",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "1.0"
+    }
+  ]
 }
 ```
 ## Document.ExportPDF
 - Exports document as pdf
 ```json
 {
-    "classname": "Document.ExportPDF",
-    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0",
-    "extension": "indd",
-    "exportFolderPath": "Z:/indd/exports"
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ],
+    "additionalData": [
+      {
+        "classname": "Document.ExportPDF",
+        "property": "exportFilePath"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "classname": "Document.ExportPDF",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "1.0",
+      "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\exports"
+    }
+  ]
 }
 ```
 ## Document.ExportHTMLFX
@@ -71,22 +113,62 @@
 - Not to use for email Newsletters, because of JavaScript.   
 ```json
 {
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ],
+    "additionalData": [
+      {
+        "classname": "Document.ExportHTMLFX",
+        "property": "exportFilePath"
+      },
+      {
+        "classname": "Document.ExportHTMLFX",
+        "property": "exportWebResourcesPath"
+      }
+    ]
+  },
+  "commands": [
+    {
       "classname": "Document.ExportHTMLFX",
       "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
       "extension": "indd",
       "version": "6.0",
       "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\exports"
+    }
+  ]
 }
 ```
 ## Document.ExportJSON
 - Exports document JSON. This is for generating web frontends / Editor clients for a document. 
 ```json
 {
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ],
+    "additionalData": [
+      {
+        "classname": "Document.ExportJSON",
+        "property": "json"
+      }
+    ]
+  },
+  "commands": [
+    {
       "classname": "Document.ExportJSON",
       "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
       "extension": "indd",
       "version": "7.0",
       "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\templates"
+    }
+  ]
 }
 ```
 ## Document.CreateCopy
@@ -95,53 +177,94 @@
 - Accepts a Client side notify data object with placeholders, which will be replaced
 ```json
 {
-    "classname": "Document.CreateCopy",
-    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0",
-    "extension": "indd",
-    "notifyUrl": [ "http://www.test.de", "http://www.test.de" ],
-    "notifyData": [
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ],
+    "additionalData": [
+      {
+        "classname": "Document.CreateCopy",
+        "property": "targetUuid"
+      },
+      {
+        "classname": "Document.CreateCopy",
+        "property": "targetFolderPath"
+      }
+    ]
+  },
+  "commands": [
     {
-      "uuid": "${newuuid}"
+      "classname": "Document.CreateCopy",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "1.0",
+      "serverless": "true",
+      "targetFolderPath": "$root\\Tests\\Functional\\Fixures\\Templates"
     }
-    ],
-    "serverless": "true"
+  ]
 }
 ```
-# Images
-## Images.RelinkAll
+# Graphics
+## Graphics.RelinkAll
 - Sets a new basepath on all Images of a document. (Impottand on migrations)
 ```json
 {
-    "classname": "Images.RelinkAll",
-    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0",
-    "extension": "indd",
-    "basePath": "Z:/indd/templates/c2335ce8-7000-4287-8972-f355ed23bd7f"
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
+      "classname": "Graphics.RelinkAll",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "1.0",
+      "basePath": "$root\\Tests\\Functional\\Fixures\\templates\\c2335ce8-7000-4287-8972-f355ed23bd7f"
+    }
+  ]
 }
 ```
-## Images.SetLink
+## Graphics.SetLink
 - Sets new links on a list of graphic objects
 ```json
 {
-    "classname": "Images.SetLinks",
-    "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
-    "version": "1.0",
-    "extension": "indd",
-    "objectToImageLinkMap": [
-      {
-        "objectId": "3222",
-        "imageId": "5e513f64-2dee-4e21-9871-53af41d6bf7b",
-        "type": "jpg",
-        "basePath": "Z:/indd/assets"
-      },
-      {
-        "objectId": "3221",
-        "imageId": "8778687-78676876-54354-786786ghfhgf",
-        "type": "jpg",
-        "basePath": "Z:/indd/assets"
-      }
-    ]
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
+      "classname": "Graphics.SetLinks",
+      "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
+      "version": "1.0",
+      "objectToImageLinkMap": [
+        {
+          "objectId": "3222",
+          "imageId": "5e513f64-2dee-4e21-9871-53af41d6bf7b",
+          "type": "jpg",
+          "basePath": "$root\\Tests\\Functional\\Fixures\\assets"
+        },
+        {
+          "objectId": "3223",
+          "imageId": "8778687-78676876-54354-786786ghfhgf",
+          "type": "jpg",
+          "basePath": "$root\\Tests\\Functional\\Fixures\\assets"
+        }
+      ]
+    }
+  ]
 }
 ```
 # TextFrames
@@ -149,10 +272,20 @@
 - Sets new text Content to a textframe
 ```json
 {
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
       "classname": "TextFrames.SetContents",
       "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
+      "extension": "indd",
       "version": "1.0",
-      "extension": "indb",
       "frameIdToContentsMap": [
         {
           "frameId": "7256",
@@ -163,6 +296,8 @@
           "contents": "and here is another"
         }
       ]
+    }
+  ]
 }
 ```
 # Books
@@ -170,32 +305,70 @@
 - Opens a book
 ```json
 {
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
       "classname": "Book.Open",
       "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
       "extension": "indb",
       "version": "1.0"
-}
-```
+    }
+  ]
+}```
 ## Book.ExportPDF
 - Exports a book as PDF
 ```json
 {
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ],
+    "additionalData": [
+      {
+        "classname": "Book.ExportPDF",
+        "property": "exportFilePath"
+      }
+    ]
+  },
+  "commands": [
+    {
       "classname": "Book.ExportPDF",
       "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
       "extension": "indb",
-      "version": "1.0",
-      "exportFolderPath": "Z:/indd/exports"
-}
-```
+      "version": "5.0 - Kopie",
+      "exportFolderPath": "$root\\Tests\\Functional\\Fixures\\exports"
+    }
+  ]
+}```
 ## Book.Contents.Add
 - adds a list with documents to a book
 ```json
  {
-      "classname": "Book.Contents.Add",
+  "id": "213123-12312-3123-asdd-asdasdasdasd",
+  "documentFolderPath": "$root\\Tests\\Functional\\Fixures\\templates",
+  "response": {
+    "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
+    "status": "open",
+    "errors": [],
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+  },
+  "commands": [
+    {
+      "classname": "BookContents.Add",
       "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
       "extension": "indb",
       "version": "5.0 - Kopie",
-      "Uuids": [
+      "documentUuids": [
         {
           "uuid": "c2335ce8-7000-4287-8972-f355ed23bd7f",
           "extension": "indd",
@@ -208,6 +381,8 @@
         }
       ]
     }
+  ]
+}
 ```
 ## Book.ExportJSON
 - Exports book and ist BookContents / Documents as JSON
@@ -219,7 +394,13 @@
     "ticketId": "213123-12312-3123-asdd-asdasdasdasd",
     "status": "open",
     "errors": [],
-    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ]
+    "urls": [ "http://www.test-cors.org/", "http://www.test-cors.org/" ],
+    "additionalData": [
+      {
+        "classname": "Book.ExportJSON",
+        "property": "json"
+      }
+    ]
   },
   "commands": [
     {
