@@ -9,12 +9,6 @@
 ## Sampleticket 
 - Ticket with one command to Export an InDesignDocument as JSON
 - Read the following wiki to get more info on the JSON Export command Response: https://github.com/pboethig/Indd-Proxy/wiki/Understanding-JSON-Export
-
-## Responseobject 
-- Each Ticket will be notified via webhook, if a property "urls" is defined in the ticket.response object.
-- You can request each pupblic property of the ticketobject by simply add the path to the property in Response.additionalData
- 
-
 ```json
 {
   "id": "213123-12312-3123-asdd-asdasdasdasd",
@@ -35,7 +29,24 @@
     }
   ]
 }
+
 ```
+## Responseobject 
+- Each Ticket will be notified via webhook, if a property "urls" is defined in the ticket.response object.
+- You can request each public property of the ticketobject by simply add the path to the property in Response.additionalData
+For instance if you want to get the Property exportFilePath from Document.ExportPdf commannd, you can add following json object in the Response object in the jsonticket
+
+
+```json
+   "additionalData": [
+      {
+        "classname": "Document.ExportPDF",
+        "property": "exportFilePath"
+      }
+    ]
+``` 
+
+
 # Available Commands
 # Document
 ## Document.Open
